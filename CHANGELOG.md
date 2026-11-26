@@ -1,3 +1,8 @@
+## 1.1.1
+
+- Documentation: complete README rewrite with examples and options reference.
+- Lower the `dio` constraint to `^5.4.0` (the changelog for 1.1.0 incorrectly said `^5.11.1`).
+
 ## 1.1.0
 
 ### Fixed
@@ -31,7 +36,7 @@
 - Sensitive headers (`Authorization`, `Cookie`, ...) are masked by default.
 - New output layout.
 - The package is now pure Dart (no Flutter SDK dependency); it still works in
-  Flutter apps. Requires Dart 3 and `dio` `^5.11.1`.
+  Flutter apps. Requires Dart 3 and `dio` `^5.4.0`.
 - pubspec: added `issue_tracker` and `topics`.
 
 ### Deprecated
