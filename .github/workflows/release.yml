@@ -11,14 +11,14 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
       - name: Set up Dart
         uses: dart-lang/setup-dart@v1
 
       - name: Get pubspec.yaml version
         id: get_version
-        run: echo "::set-output name=version::$(grep 'version:' pubspec.yaml | awk '{ print $2}')"
+        run: echo "version=$(grep '^version:' pubspec.yaml | awk '{ print $2}')" >> "$GITHUB_OUTPUT"
 
       - name: Create Release
         id: create_release
